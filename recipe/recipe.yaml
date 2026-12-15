@@ -22,7 +22,7 @@ outputs:
     requirements:
       run:
         - python >=3.10
-        - qgis >=${{ qgis_ltr_version }},<4
+        - qgis >=${{ qgis_ltr_version }}
         - colorama
         - defusedxml
         - gdal
