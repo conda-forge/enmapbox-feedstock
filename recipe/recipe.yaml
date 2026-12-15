@@ -21,7 +21,7 @@ outputs:
       noarch: generic
     requirements:
       run:
-        - python >=3.10
+        - python >=3.11
         - qgis >=${{ qgis_ltr_version }}
         - colorama
         - defusedxml
