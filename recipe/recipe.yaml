@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   version: "0.2.0"
-  qgis_ltr_version: "3.44"  # adjust to current LTR
+  qgis_ltr_version: "4.0.0"  # adjust to current LTR
 
 recipe:
   name: enmapbox-suite
