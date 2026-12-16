@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "0.3.0"
   qgis_ltr_version: "4.0.0"  # adjust to current LTR
 
 recipe:
@@ -9,7 +9,7 @@ recipe:
   version: ${{ version }}
 
 build:
-  number: 3
+  number: 0
 
 outputs:
   # -------------------
