@@ -2,14 +2,14 @@ schema_version: 1
 
 context:
   version: "0.3.0"
-  qgis_version: "4.2.0"  # adjust to current LTR again as soon as QGIS LTR moves to 4.2
+  qgis_ltr_version: "4.0.0"  # adjust to current LTR
 
 recipe:
   name: enmapbox-suite
   version: ${{ version }}
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   # -------------------
@@ -22,7 +22,7 @@ outputs:
     requirements:
       run:
         - python >=3.11
-        - qgis >=${{ qgis_version }}
+        - qgis >=${{ qgis_ltr_version }}
         - colorama
         - defusedxml
         - gdal
