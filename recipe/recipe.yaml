@@ -2,14 +2,14 @@ schema_version: 1
 
 context:
   version: "0.3.0"
-  qgis_ltr_version: "4.0.0"  # adjust to current LTR
+  qgis_version: "4.2.0"  # adjust to current LTR again as soon as QGIS LTR moves to 4.2
 
 recipe:
   name: enmapbox-suite
   version: ${{ version }}
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   # -------------------
@@ -22,7 +22,7 @@ outputs:
     requirements:
       run:
         - python >=3.11
-        - qgis >=${{ qgis_ltr_version }}
+        - qgis >=${{ qgis_version }}
         - colorama
         - defusedxml
         - gdal
@@ -38,7 +38,7 @@ outputs:
             - qgis
             - osgeo.gdal
             - numba
-          pip_check: false
+          pip_check: true
       - script:
           - python -c "import os; os.environ['QT_QPA_PLATFORM']='offscreen'; from qgis.core import QgsApplication; app = QgsApplication([], False); app.initQgis(); print('QGIS OK'); app.exitQgis()"
   # ------------
