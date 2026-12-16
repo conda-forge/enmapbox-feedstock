@@ -38,7 +38,7 @@ outputs:
             - qgis
             - osgeo.gdal
             - numba
-          pip_check: false
+          pip_check: true
       - script:
           - python -c "import os; os.environ['QT_QPA_PLATFORM']='offscreen'; from qgis.core import QgsApplication; app = QgsApplication([], False); app.initQgis(); print('QGIS OK'); app.exitQgis()"
   # ------------
