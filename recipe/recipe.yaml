@@ -54,8 +54,8 @@ outputs:
         - astropy-base
         - catboost
         - enfrosp_enmapboxapp
-        - enpt >=1.4.1
-        - enpt_enmapboxapp >=1.2.0
+        - enpt >=1.5.1
+        - enpt_enmapboxapp >=1.4.0
         - h5py
         - lightgbm
         - lightning
