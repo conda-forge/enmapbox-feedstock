@@ -9,7 +9,7 @@ recipe:
   version: ${{ version }}
 
 build:
-  number: 2
+  number: 3
 
 outputs:
   # -------------------
@@ -23,6 +23,7 @@ outputs:
       run:
         - python >=3.11
         - qgis >=${{ qgis_version }}
+        - conda-ecosystem-user-package-isolation  # sets PYTHONNOUSERSITE=1 when activating the environment
         - colorama
         - defusedxml
         - gdal
